@@ -1,6 +1,6 @@
 [package]
 name = "tpm_roots"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2021"
 # Follows certval's MSRV: the material now arrives through certval_stores_tpm, and certval is what
 # sets the floor for everything in that chain.
@@ -10,7 +10,7 @@ rust-version = "1.89"
 # The material. `default-features = false` keeps `reqwest-client` off: nothing here fetches, and the
 # HTTP stack is compiled by everyone who depends on a provider crate.
 certval_stores_core = { version = "0.1.0-rc.1", default-features = false }
-certval_stores_tpm = { version = "1.0.0-rc.1", default-features = false, features = ["tpm"] }
+certval_stores_tpm = { version = "1.0.0-rc.2", default-features = false, features = ["tpm"] }
 
 # `default-features = false` drops `remote`, and with it reqwest and the url -> idna -> icu
 # stack. Nothing here fetches: the material arrives through certval_stores_tpm.

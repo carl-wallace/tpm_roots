@@ -99,9 +99,9 @@ checksum = "46fa7b54ececc332fd705fb5f5f9e4424ab140c8fe6970f979ca03be677f5b28"
 
 [[package]]
 name = "certval_stores_tpm"
-version = "1.0.0-rc.1"
+version = "1.0.0-rc.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "95fac7b3c8c8c5d27bd93d7db240767f31112c2925e955462e66fbab100195bf"
+checksum = "e8b9da1fa31de73aefd9a26109a9b3c8d27cfe75a25f575ed826fd947efa3890"
 dependencies = [
  "certval_stores_provider_core",
 ]
@@ -774,7 +774,7 @@ dependencies = [
 
 [[package]]
 name = "tpm_roots"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "certval",
  "certval_stores_core",
